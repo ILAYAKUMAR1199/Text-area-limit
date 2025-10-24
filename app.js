@@ -11,6 +11,10 @@ textarea.addEventListener("keyup",function(){
         error.style.display="block"
         
     }
+    else{
+        error.style.display="none"
+    }
+
 
 
 
