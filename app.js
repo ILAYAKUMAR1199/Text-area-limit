@@ -7,12 +7,12 @@ var error=inputcontainer.querySelector(".error")
 textarea.addEventListener("keyup",function(){
     var characterlength = textarea.value.length
     currentnumber.innerHTML=characterlength
-    if(characterlength>200){
-        error.style.display="block"
+    if(characterlength<200){
+        error.style.display="none"
         
     }
     else{
-        error.style.display="none"
+        error.style.display="block"
     }
 
 
@@ -20,3 +20,4 @@ textarea.addEventListener("keyup",function(){
 
 
 })
+
